@@ -1,0 +1,10 @@
+name: SimpleClicker
+version: '0.0.1'
+main: net.milanchik.simpleClicker.SimpleClicker
+api-version: '1.21'
+
+commands:
+  clicker:
+    aliases:
+      - click
+      - c
