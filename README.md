@@ -1,5 +1,5 @@
 # SimpleClicker
-> *Core: Paper 1.21.X*
+> *Core: Paper 1.21+*
 
 ### Commands: 
 - /clicker 
